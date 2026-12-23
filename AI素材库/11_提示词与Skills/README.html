@@ -1,0 +1,69 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>提示词与 Skills 总览</title><style>*{box-sizing:border-box}body{margin:0;background:#f6f5f1;color:#1b2733;font-family:"Microsoft YaHei","PingFang SC","Noto Sans SC",system-ui,sans-serif;line-height:1.85;font-size:15px}
+.top{background:#fff;border-bottom:1px solid #e5e2da;padding:12px 24px;display:flex;gap:16px;align-items:center;font-size:13px;position:sticky;top:0;z-index:5}
+.top a{color:#0f766e;text-decoration:none;font-weight:700}.top span{color:#7b8794}
+.wrap{max-width:1000px;margin:26px auto 80px;background:#fff;border:1px solid #e7e3da;border-radius:18px;padding:34px 44px;box-shadow:0 12px 40px -28px rgba(15,23,42,.35)}
+h1{font-family:"Noto Serif SC","Songti SC",serif;font-size:32px;line-height:1.3;margin:0 0 18px;color:#12202b}
+h2{font-size:23px;margin:38px 0 12px;padding-top:14px;border-top:2px solid #14202b;line-height:1.35}
+h3{font-size:18px;margin:26px 0 8px;color:#0f5d5a}
+h4{font-size:16px;margin:18px 0 6px}
+p{margin:9px 0} a{color:#0f766e} strong{color:#0b1620}
+blockquote{margin:14px 0;padding:12px 16px;background:#f3faf8;border-left:3px solid #0f766e;color:#3e515c;font-size:14px;border-radius:0 10px 10px 0}
+code{font-family:Consolas,"Courier New",monospace;font-size:.88em;background:#f0ede6;padding:1px 6px;border-radius:5px;color:#8a3b12}
+pre{background:#15212b;color:#e8eef4;padding:16px 18px;border-radius:12px;overflow:auto;line-height:1.6;font-size:13px}
+pre code{background:transparent;color:inherit;padding:0}
+table{border-collapse:collapse;width:100%;margin:14px 0;font-size:13.5px}
+th{background:#172a35;color:#fff;text-align:left;padding:9px 10px}
+td{border-bottom:1px solid #e8e5dd;padding:8px 10px;vertical-align:top}
+tr:nth-child(even) td{background:#fbfaf7}
+ul,ol{padding-left:24px}li{margin:4px 0}
+hr{border:0;border-top:1px dashed #ddd8cc;margin:28px 0}
+@media(max-width:700px){.wrap{padding:22px 18px;margin:10px}.top{padding:10px 14px}}
+@media print{.top{display:none}body{background:#fff}.wrap{border:0;box-shadow:none;padding:0}}</style></head><body>
+<div class="top"><a href="../素材库索引.html">← 返回素材库索引</a><span>AI 爆款素材库 · 提示词与 Skills 总览</span></div>
+<div class="wrap"><h1>提示词与 Skills 总览</h1>
+<blockquote>
+<p>配套：<code>D:\AI素材库\05_科技感3D动画</code>、<code>06_Claude_3D可爱动画</code>、<code>07_生活工具设备拆解动画</code>、<code>08_AE与AI_3D制作流程</code><br />
+说明：公开提示词按原作者分享的原文照录并注明来源；带“【自拟模板】”的是为你的创作场景整理的可直接套用模板，不是任何作者的原话。</p>
+</blockquote>
+<table>
+<thead>
+<tr>
+<th>文件</th>
+<th>解决什么问题</th>
+<th>主要来源</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>01_Claude_5.5_3D动画_提示词与渲染流程.md</code></td>
+<td>Claude Opus 5.5 / Fable 5.5 怎么“用代码做 3D 动画”：核心提示词、分镜模板、逐帧渲染流程、可爱角色 / 产品拆解模板</td>
+<td>MuseAICode、JasonZhu.AI、ClaudeAnimationBase、Hugging Face 教程</td>
+</tr>
+<tr>
+<td><code>02_爆款Opus5.5提示词合集.md</code></td>
+<td>14 条已经在 X 上跑出高播放的原始提示词（动效 / 科普 / 3D / 游戏 / 产品）</td>
+<td>MuseAICode 整理的 awesome-opus5-5-videos 公开提示词</td>
+</tr>
+<tr>
+<td><code>03_Skills与AI_AE工作流.md</code></td>
+<td>Claude Skill、Remotion、p5.js、AE 脚本、GPT 操控 AE 的完整工作流；B 站高赞教程索引</td>
+<td>ClaudeAnimationBase、B 站 UP 主（我是阿众 / 太阳鸽鸽棒 / 阳子YoungZi / 灰渡 等）</td>
+</tr>
+<tr>
+<td><code>04_AE脚本与SKILL模板.md</code></td>
+<td>可直接复制的 AE ExtendScript 生成提示词、Claude <code>SKILL.md</code> 模板、3D 产品拆解动画提示词、可爱角色动画提示词</td>
+<td>【自拟模板】+ 公开工作流整理</td>
+</tr>
+</tbody>
+</table>
+<h2>三条先记住的结论</h2>
+<ol>
+<li><strong>Claude 5.5 / Opus 5.5 不直接生成视频</strong>：它写代码（Three.js / Canvas / WebGL / Shader / SVG / GSAP / p5.js），再由无头浏览器逐帧截图、ffmpeg 编码成 MP4。所以“做 3D 动画”的关键是：<strong>分镜先行 + 代码化资产 + 确定性渲染</strong>。</li>
+<li><strong>提示词要写“约束”而不是写“形容词”</strong>：例如“1024×1024、1s hook、loop”“每一帧只能由时间 t 决定，不用 Math.random / Date.now / CSS 过渡”“先给分镜表，确认后再写每个场景的渲染器”。</li>
+<li><strong>AE 的正确接入方式</strong>是让模型生成 ExtendScript（.jsx）/AE 表达式，或生成可导入的 SVG / PNG 序列 / 分层素材，再由 AE 合成；不要让模型“直接剪 AE 工程”。</li>
+</ol>
+<h2>配套音频与文案</h2>
+<ul>
+<li>配乐：<code>D:\AI素材库\10_配乐库</code>（12 首 CC BY 4.0 纯音乐，含科技 / 可爱 / 国风 / 史诗 / 悬疑 / 治愈六类，附 <code>配乐清单.csv</code>）</li>
+<li>文案：<code>D:\AI素材库\12_文案库</code>（AI 创作标题模板、开头 3 秒钩子、结尾互动、去 AI 味清单、真实高赞标题 121 条）</li>
+</ul></div></body></html>

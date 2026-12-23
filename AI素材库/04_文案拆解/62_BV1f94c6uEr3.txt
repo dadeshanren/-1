@@ -1,0 +1,22 @@
+序号：62｜BVID：BV1f94c6uEr3｜分区：03_AI博主_教程_Agent工具
+标题：【经验开源】AI 做动画视频完全指南：原理、技巧、Skill 一次给全
+UP主：code秘密花园（mid 474921808）
+链接：https://www.bilibili.com/video/BV1f94c6uEr3
+数据：播放 372,543｜点赞 24,045｜投币 8,095｜收藏 45,356｜分享 3,801｜弹幕 173｜评论 1,268
+点赞率：6.45%｜时长：942秒｜发布时间：2026-11-02
+标签：vibe知识大赏 / 人工智能 / 学习 / 开源 / 大模型 / Agent
+
+【简介/文案原文】
+Skill 仓库：https://github.com/ConardLi/garden-skills
+
+用法：把上面的链接丢给你的 Agent，说一句「帮我安装 motion-showreel Skill」，然后直接提你的视频需求就可以啦！
+
+【评论区高赞反馈（前15条）】
+- [543赞] Skill 仓库：https://github.com/ConardLi/garden-skills
+
+用法：把上面的链接丢给你的 Agent，说一句「帮我安装 motion-showreel Skill」，然后直接提你的视频需求就可以啦！
+- [231赞] 有几点感悟：1. 感觉有审美的大模型都蛮贵的。2. 现在好多都先用canvas来做，如果各大操作系统能将WebGPU的壁垒打通，到时候又将迎来一轮创作井喷。3. 剪辑软件或者其他软件应该都降维到代码操作，目前感觉这个方向的软件还比较稀缺
+- [154赞] 用deepseek-v4.1-flash-1017做的一个《克劳德“补太阳”》视频[doge][doge]剧情逻辑有点幼稚，但画面还行[doge][doge]
+
+【入选说明】
+code秘密花园：AI做动画视频完全指南（原理/技巧/Skill），24k赞/94万播放

@@ -1,0 +1,52 @@
+序号：81｜BVID：BV16MJY6yEKq｜分区：06_Claude_3D可爱动画
+标题：[opus5.5]千本樱
+UP主：BlackDawn（mid 476266223）
+链接：https://www.bilibili.com/video/BV16MJY6yEKq
+数据：播放 1,440,153｜点赞 238,591｜投币 78,195｜收藏 124,604｜分享 21,167｜弹幕 7,179｜评论 8,845
+点赞率：16.57%｜时长：253秒｜发布时间：2026-10-17
+标签：发现《千本桜》 / 音乐 / VOCALOID / 初音ミク / MV / 初音未来 / 千本樱 / claude / ai
+
+【简介/文案原文】
+原曲：《千本桜》
+作词・作曲：黒うさP（WhiteFlame）
+演唱：初音ミク
+吉他：hajime
+
+原MV插画及服装设计：一斗まる
+原MV视频制作：三重の人
+原作：https://www.nicovideo.jp/watch/sm15630734
+
+角色：初音ミク（千本桜造型）
+初音ミク © Crypton Future Media, INC.
+
+角色二次创作参考 Piapro Character License（PCL）：
+https://piapro.jp/license/pcl/summary
+
+本视频使用原版歌曲音源，画面为重新制作的非商业同人创作。歌曲、录音及原作设计的相关权利归各自权利人所有。
+
+————
+
+制作说明
+
+Claude Code + Claude Opus 5.5（xhigh + ultracode）
+制作基本由Claude主导
+
+耗费30亿token，max20x半个周额度。max20x每月200美元，真要量化的话，这次消耗在168元人民币左右
+
+整部MV通过Remotion进行画面合成，3D场景由Claude通过Blender MCP操控Blender完成建模与渲染，除初音角色图由Anima生成外，其余场景与画面效果均由Claude制作。
+
+一轮直出还是有些明显的问题，小修了下
+
+————
+
+最开始的提示词是
+
+给千本樱制作一个mv，本地有歌和字幕，自由发挥，质量尽可能最好，分镜连贯流畅，需要什么工具直接下，comfyui可以用来生成角色本地有工作流示例的图，尽量风格化一下让ai图不那么出戏……修图可以用 gpt-image，【此处省略网关URL和Key，主要用于调用图像接口】
+
+【评论区高赞反馈（前15条）】
+- [7204赞] 科技改变生活，也是单车变摩托了[星幕回响_点赞]
+- [4548赞] 完成度がとても高いです！！！日本でも絶対流行ります！YouTubeに投稿したら良いと思います！
+- [2850赞] 虽然是原唱，但还是想发这张图
+
+【入选说明】
+BlackDawn《[opus5.5]千本樱》23.9万赞/144万播放：Claude Opus 5.5生成初音未来PV，MV级转场与角色一致性

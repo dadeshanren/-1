@@ -1,0 +1,33 @@
+序号：63｜BVID：BV1xFnt6zE3K｜分区：03_AI博主_教程_Agent工具
+标题：全网 150 万播放的 AI 动画，怎么做的？分享我的制作全流程
+UP主：PlotoMe（mid 13247783）
+链接：https://www.bilibili.com/video/BV1xFnt6zE3K
+数据：播放 209,137｜点赞 6,746｜投币 3,029｜收藏 16,801｜分享 2,354｜弹幕 84｜评论 913
+点赞率：3.23%｜时长：1929秒｜发布时间：2026-10-23
+标签：人工智能 / 动画制作 / 创作幕后 / AI动画 / AI做视频 / AI工作流 / 视频制作流程 / 科普动画 / Obsidian / Opus 5.5
+
+【简介/文案原文】
+上一条 46 分钟的 AI 动画全网播放 150 万，很多人问我是怎么做的，用了什么工具，又花了多少时间和钱。这一条把制作全流程从头讲一遍：先试试一句话做一条科普短片，再拆开那条长片，看看从写稿、定风格到配音、动画和发布，每一步是怎么做的。哪些活可以交给 AI，哪些地方得自己盯着，我把实际做过的样片和改过的版本都拿出来讲。我也不会剪辑，不会用 Blender，就从怎么给 AI 说清楚需求开始。
+
+相关链接
+博客《我是如何借助 AI 制作一支长视频的》（片中提到的 Awesome AI Motion、曲库表、风险合规表都在里面）：https://ploto.me/posts/how-i-made-a-long-video-with-ai/
+上一条《攒多少钱才能不上班》：BV1eTHZ6gENk · YouTube https://youtu.be/C2rOSlCbsoE
+
+制作说明
+本片含 AI 生成合成内容：AI 辅助写稿、编写动画代码并合成旁白，选题、审阅和最终取舍由我完成；片中另有作为案例展示的 AI 图像和视频。旁白语音：Gemini TTS。
+
+音乐（经剪辑、循环与淡入淡出）：Lee Rosevere《Edge of the Woods》《Thought Bubbles》《Making the Connections》《Thoughtful》《Systematic》《Content》《Going Home》，来源 Free Music Archive（freemusicarchive.org/music/lee-rosevere），CC BY 4.0（creativecommons.org/licenses/by/4.0）
+
+引用作品（作者 · 平台，讲解引用；各作品权利归原作者）
+风格样片：《Room to Think》《Patent Pending: The Cloud Catcher》《From Bean to Cup》《The Swordsman and the River》《The Line That Never Lifted》© LemoLab（Lemo-Opuscar），CC BY 4.0，github.com/lemomo-ai/lemo-opuscar
+AI 动画作品 · X：Koldo Huici、Ori Silver、Gavin Purcell、wheresryan22（Anatomy）、宝玉、Tz、WY、Deedy Das、Ryan Sael、konstantinsaifo、zero、Stephan Livera、Dilum Sanjaya、donald、AZIZ；作品索引 Awesome AI Motion（guanmo-ai）
+图片与视频：爱因斯坦照片 Arthur Sasse（1951）；Wikimedia Commons 上的 AI 生成示例（MrAlanKoh、Prototyperspective、VulcanSphere、FallingGravity）与 Claudio Testa、ExclusiveRelief17、Extemporalist（CC0）
+
+【评论区高赞反馈（前15条）】
+- [402赞] deepseek也可以
+用remotion，一条1分钟卡通短片也就一两块钱成本，六七十分及格水平。
+- [95赞] 五条评论，三条是大肥鱼没绷住[星星眼]
+- [86赞] 38.9 亿 token 换 46 分钟，这账看得我肉疼
+
+【入选说明】
+PlotoMe：全网150万播放AI动画的制作全流程复盘，6.7k赞/20.9万播放

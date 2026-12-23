@@ -1,0 +1,1247 @@
+{
+ "collected_at": "2026-12-22T14:20:30",
+ "source": "api.bilibili.com/x/web-interface/search/type (public, logged-out)",
+ "queries": [
+  {
+   "kw": "我是不白吃",
+   "pages": 2
+  },
+  {
+   "kw": "不白吃 山海经",
+   "pages": 2
+  },
+  {
+   "kw": "不白吃话山海经 精卫",
+   "pages": 1
+  },
+  {
+   "kw": "无聊的无桥",
+   "pages": 2
+  },
+  {
+   "kw": "无桥 山海经",
+   "pages": 1
+  },
+  {
+   "kw": "柒叶Qiye",
+   "pages": 2
+  },
+  {
+   "kw": "柒叶 假如神仙",
+   "pages": 2
+  },
+  {
+   "kw": "柒叶 神话",
+   "pages": 1
+  },
+  {
+   "kw": "栖光 天宫之约",
+   "pages": 2
+  },
+  {
+   "kw": "天宫之约",
+   "pages": 2
+  },
+  {
+   "kw": "阿盐 穿越山海经",
+   "pages": 2
+  },
+  {
+   "kw": "穿越山海经",
+   "pages": 2
+  },
+  {
+   "kw": "AI疯人院",
+   "pages": 2
+  },
+  {
+   "kw": "AI咒术师",
+   "pages": 2
+  },
+  {
+   "kw": "郭筝 大话山海经",
+   "pages": 1
+  },
+  {
+   "kw": "酒九 山海异闻录",
+   "pages": 1
+  },
+  {
+   "kw": "山海异闻录",
+   "pages": 1
+  },
+  {
+   "kw": "精卫填海 AI",
+   "pages": 2
+  },
+  {
+   "kw": "精卫填海 动画",
+   "pages": 2
+  },
+  {
+   "kw": "山海经 精卫",
+   "pages": 2
+  },
+  {
+   "kw": "精卫填海 短片",
+   "pages": 1
+  }
+ ],
+ "log": [
+  {
+   "kw": "我是不白吃",
+   "page": 1,
+   "at": "2026-12-22T14:20:11",
+   "code": 0,
+   "message": "OK",
+   "n": 20
+  },
+  {
+   "kw": "我是不白吃",
+   "page": 2,
+   "at": "2026-12-22T14:20:13",
+   "code": 0,
+   "message": "OK",
+   "n": 20
+  },
+  {
+   "kw": "不白吃 山海经",
+   "page": 1,
+   "at": "2026-12-22T14:20:22",
+   "code": 0,
+   "message": "OK",
+   "n": 20
+  },
+  {
+   "kw": "不白吃 山海经",
+   "page": 2,
+   "at": "2026-12-22T14:20:30",
+   "error": "HTTPError: HTTP Error 412: Precondition Failed"
+  }
+ ],
+ "items": [
+  {
+   "bvid": "BV1zC8KzGEip",
+   "author": "我是不白吃",
+   "mid": 451296298,
+   "title": "这么多年，我的《西游记》白读了？",
+   "play": 1679703,
+   "like": 2470,
+   "danmaku": 57,
+   "favorites": 8110,
+   "duration": "1:22",
+   "pubdate": 1753330350,
+   "pic": "//i0.hdslb.com/bfs/archive/be47143823e772cf2103094076168b408c3c2fe3.jpg",
+   "desc": "",
+   "tag": "日常,童年,冷知识,西游记,经典,唐僧,孙悟空,猪八戒,沙和尚,科普",
+   "typename": "国产动画",
+   "arcurl": "http://www.bilibili.com/video/av114906246421767",
+   "found_by": [
+    "不白吃 山海经",
+    "我是不白吃"
+   ]
+  },
+  {
+   "bvid": "BV1LT4y1s7QJ",
+   "author": "我是不白吃",
+   "mid": 451296298,
+   "title": "一颗果冻是怎样诞生的？",
+   "play": 1043855,
+   "like": 40414,
+   "danmaku": 284,
+   "favorites": 7518,
+   "duration": "1:17",
+   "pubdate": 1703734200,
+   "pic": "//i2.hdslb.com/bfs/archive/322baccfd8f35efc5bd8792a93cae19c7f09fc0e.jpg",
+   "desc": "",
+   "tag": "晒出你的2023年度美食,果冻,小吃,吃货,甜品,蒟蒻,蒟蒻果冻,2023热门年度盘点,美食,零食,搞笑",
+   "typename": "美食侦探",
+   "arcurl": "http://www.bilibili.com/video/av922791880",
+   "found_by": [
+    "我是不白吃"
+   ]
+  },
+  {
+   "bvid": "BV11PjTzDE2A",
+   "author": "第五人格脑玩家",
+   "mid": 3546810526206769,
+   "title": "我是不白吃-781~782话，一键观看！",
+   "play": 691419,
+   "like": 527,
+   "danmaku": 41,
+   "favorites": 3054,
+   "duration": "4:10",
+   "pubdate": 1748135693,
+   "pic": "//i1.hdslb.com/bfs/archive/98cb0a8f1a88237f896b59965a0d35e6109c3f7b.jpg",
+   "desc": "-",
+   "tag": "漫画,一键,动画短片",
+   "typename": "手机游戏",
+   "arcurl": "http://www.bilibili.com/video/av114565803151990",
+   "found_by": [
+    "不白吃 山海经",
+    "我是不白吃"
+   ]
+  },
+  {
+   "bvid": "BV1vP411f7xa",
+   "author": "bili_30855451365",
+   "mid": 1510814905,
+   "title": "我是不白吃",
+   "play": 18520,
+   "like": 69,
+   "danmaku": 4,
+   "favorites": 40,
+   "duration": "8:42",
+   "pubdate": 1678255506,
+   "pic": "//i2.hdslb.com/bfs/archive/985114a9a022d3e224dc0a9962f3542d5f229383.png",
+   "desc": "网络电视\n我是不白吃不吃白不吃",
+   "tag": "影视剪辑",
+   "typename": "影视剪辑",
+   "arcurl": "http://www.bilibili.com/video/av310708322",
+   "found_by": [
+    "我是不白吃"
+   ]
+  },
+  {
+   "bvid": "BV1qLuy6VEuS",
+   "author": "七月二十六的小蜜蜂",
+   "mid": 3546670897826756,
+   "title": "我是不白吃 我真是太有文化了",
+   "play": 6488,
+   "like": 16,
+   "danmaku": 61,
+   "favorites": 18,
+   "duration": "20:58",
+   "pubdate": 1786501551,
+   "pic": "//i1.hdslb.com/bfs/archive/7e0eedf90ceb64bdbe103afe64f111db176cda56.jpg",
+   "desc": "",
+   "tag": "记录,娱乐",
+   "typename": "日常",
+   "arcurl": "http://www.bilibili.com/video/av117080137471033",
+   "found_by": [
+    "我是不白吃"
+   ]
+  },
+  {
+   "bvid": "BV1aU4y167fw",
+   "author": "bili_1507625848",
+   "mid": 1507625848,
+   "title": "我是不白吃山海经",
+   "play": 56468,
+   "like": 39,
+   "danmaku": 2,
+   "favorites": 127,
+   "duration": "0:54",
+   "pubdate": 1661518081,
+   "pic": "//i0.hdslb.com/bfs/archive/2f44234333b3fcc17b8ca220a9f9f6391e073b1e.jpg",
+   "desc": "我是不白吃",
+   "tag": "动画MV",
+   "typename": "动画综合",
+   "arcurl": "http://www.bilibili.com/video/av687416683",
+   "found_by": [
+    "不白吃 山海经",
+    "我是不白吃"
+   ]
+  },
+  {
+   "bvid": "BV171yMzSE2A",
+   "author": "黑纹白斑马",
+   "mid": 1263732318,
+   "title": "【中配】我见到了14种你不敢信存在的动物 - Zhong OLqu0dsuovc",
+   "play": 51046,
+   "like": 282,
+   "danmaku": 77,
+   "favorites": 349,
+   "duration": "20:21",
+   "pubdate": 1797119183,
+   "pic": "//i2.hdslb.com/bfs/archive/1fd580f9a4a9e1c6aec491ce232a06a7b2a0535f.png",
+   "desc": "https://www.youtube.com/watch?v=OLqu0dsuovc\n原视频：I Met 14 Pets You Won&#x27;t Believe Exist!\n原作者：Zhong\n发布日期：2026-12-05\n视频链接：https://www.youtube.com/watch?v=OLqu0dsuovc\n\n✨ 想看英文原声？请关注 @英文白斑马\n\n00:00 14只神奇动物开场\n介绍本期视频将展示14种罕见动物，包括双头猫、世界最大的鱼、最致命的兔子和蜘蛛狗等。\n\n00:08 蜘蛛猴狼蛛",
+   "tag": "趣味科普,OLqu0dsuovc,黑纹白斑马,YouDub,Zhong,罕见动物,自然科普,动物科普,动物观察,神奇动物,野生动物",
+   "typename": "野生动物",
+   "arcurl": "http://www.bilibili.com/video/av117775972435522",
+   "found_by": [
+    "我是不白吃"
+   ]
+  },
+  {
+   "bvid": "BV1J4411B7WX",
+   "author": "重力聿画",
+   "mid": 109628076,
+   "title": "【吃了不白吃】街边美食大pk，谁能承包我的胃（第一弹）",
+   "play": 633512,
+   "like": 7973,
+   "danmaku": 651,
+   "favorites": 4383,
+   "duration": "0:50",
+   "pubdate": 1567162649,
+   "pic": "//i0.hdslb.com/bfs/archive/9a0640ad11fe222c11e786c40821a6af73364a2d.jpg",
+   "desc": "YOYO切克闹，美食说唱第一弹，喜欢不如点个赞，好让二弹不太慢~",
+   "tag": "街头美食,有声漫画,街头小吃,不白吃的美食冷姿势,美食",
+   "typename": "动态漫.广播剧",
+   "arcurl": "http://www.bilibili.com/video/av66035622",
+   "found_by": [
+    "我是不白吃"
+   ]
+  },
+  {
+   "bvid": "BV1mu3c6LEWj",
+   "author": "列肌鹏视频精选",
+   "mid": 3706929104817013,
+   "title": "我是不白吃文化吃货2",
+   "play": 17745,
+   "like": 134,
+   "danmaku": 4,
+   "favorites": 89,
+   "duration": "50:27",
+   "pubdate": 1785139368,
+   "pic": "//i2.hdslb.com/bfs/archive/68af195724a9cec827511a995d973af564dd0cc4.jpg",
+   "desc": "-",
+   "tag": "我是不白吃,美食,文化",
+   "typename": "日常",
+   "arcurl": "http://www.bilibili.com/video/av116990832347485",
+   "found_by": [
+    "我是不白吃"
+   ]
+  },
+  {
+   "bvid": "BV12fKMziEMx",
+   "author": "红掌叶子",
+   "mid": 3546921371175109,
+   "title": "我是不白吃，揭秘《我是不白吃》饮食趣闻",
+   "play": 247510,
+   "like": 4549,
+   "danmaku": 9,
+   "favorites": 1359,
+   "duration": "1:7",
+   "pubdate": 1750742672,
+   "pic": "//i0.hdslb.com/bfs/archive/b91379efef773ec95688e25945490c2680357c39.jpg",
+   "desc": "-",
+   "tag": "美食,抖音精选,原创动画,动画短片",
+   "typename": "野生动物",
+   "arcurl": "http://www.bilibili.com/video/av114736662318110",
+   "found_by": [
+    "我是不白吃"
+   ]
+  },
+  {
+   "bvid": "BV1og89zgERc",
+   "author": "宝贝关注我看动画",
+   "mid": 3546850881701936,
+   "title": "【解压美食视频】被辣椒辣出猪叫仍坚持",
+   "play": 32588,
+   "like": 372,
+   "danmaku": 63,
+   "favorites": 725,
+   "duration": "2:39",
+   "pubdate": 1754018400,
+   "pic": "//i1.hdslb.com/bfs/archive/9877788864e6ee70efaad8dacf21b4f25f83b894.jpg",
+   "desc": "本账号所有视频均来自外网，每日更新\n本账号所有视频均来自外网，每日更新\n本账号所有视频均来自外网，每日更新\n\n重要的事情说三遍！！！",
+   "tag": "解压视频,动画种草激励计划,美食吃播,搞笑,治愈系动画,动画短片,美食,美食动画",
+   "typename": "同人·手书",
+   "arcurl": "http://www.bilibili.com/video/av114934599978356",
+   "found_by": [
+    "我是不白吃"
+   ]
+  },
+  {
+   "bvid": "BV1yGmUzLEKX",
+   "author": "中外童话故事",
+   "mid": 3494357032241787,
+   "title": "寓言故事《破碗和金碗》，主页看100+精品原创动画故事！",
+   "play": 3053,
+   "like": 15,
+   "danmaku": 6,
+   "favorites": 12,
+   "duration": "3:42",
+   "pubdate": 1797595200,
+   "pic": "//i2.hdslb.com/bfs/archive/7479ec30456fdb58863be0433a9bfe8309c1c0df.jpg",
+   "desc": "#成语故事 #童话故事 #儿童睡前故事 #儿童动画 #动画故事 \n睡前故事，绘本故事，亲子故事，亲子早教，故事，寓言故事，3-6岁儿童动画视频，成语故事6-12周岁，成语故事300个视频完整版，100个成语故事，儿童睡前故事格林童话，成语故事寓言故事，启蒙小故事，成语故事3-6岁，小儿睡前故事，故事书3-6岁睡前故事，3-6岁儿童启蒙早教益智，幼儿早教0-3岁早教启蒙，0到3岁早教启蒙动画片推荐，4-6岁儿童启蒙早教，3-6岁儿童启蒙早教益智，寓言成语故事，成语故事动画，儿童成语故事推荐，有趣的",
+   "tag": "睡前故事,AI启蒙动画创作大赛,启蒙早教,动画故事,动画短片,原创动画,动画,儿童动画,成语故事,寓言故事",
+   "typename": "短片",
+   "arcurl": "http://www.bilibili.com/video/av117795115309128",
+   "found_by": [
+    "我是不白吃"
+   ]
+  },
+  {
+   "bvid": "BV16XmdzcE24",
+   "author": "宝妈趣玩",
+   "mid": 336684934,
+   "title": "盘点\"妈见打\"清洁工具：80后PK00后，竟是奇葩零食？",
+   "play": 248624,
+   "like": 183,
+   "danmaku": 3,
+   "favorites": 615,
+   "duration": "4:20",
+   "pubdate": 1797638400,
+   "pic": "//i2.hdslb.com/bfs/archive/f238227a55bb7ae066b0af483f06b65fd9df5916.jpg",
+   "desc": "这些东西真的是零食？",
+   "tag": "记录我的美食日常,网红零食,童年零食,吃播,辣条,糖果,饮料,巧克力,美食,零食",
+   "typename": "美食测评",
+   "arcurl": "http://www.bilibili.com/video/av117800819491771",
+   "found_by": [
+    "我是不白吃"
+   ]
+  },
+  {
+   "bvid": "BV1PKyUzzEhv",
+   "author": "肉吃面条",
+   "mid": 2005425358,
+   "title": "16块买了红绿灯造型的糖果，放石板上烧烤一下，好吃极了",
+   "play": 704174,
+   "like": 603,
+   "danmaku": 62,
+   "favorites": 945,
+   "duration": "4:50",
+   "pubdate": 1795686226,
+   "pic": "//i2.hdslb.com/bfs/archive/9985a04b6694a7ec548f0ca67a2ed8589b9da0c1.jpg",
+   "desc": "在超市用16块，买了一个红绿灯造型的糖果，一个风车造型的吸管糖，一瓶石头造型的糖，一包粑粑造型的软糖，还有一瓶喝的安慕希饮料，然后开车回到营地后，放石板上烧烤一下，撒上烧烤料，尝一口香甜可口太好吃了",
+   "tag": "食玩,肉吃面条,记录我的美食日常,红绿灯糖果,怀旧零食,童年零食,童年回忆",
+   "typename": "田园美食",
+   "arcurl": "http://www.bilibili.com/video/av117682087206197",
+   "found_by": [
+    "我是不白吃"
+   ]
+  },
+  {
+   "bvid": "BV1TkkmzMEpV",
+   "author": "小宅动画",
+   "mid": 3546604187420918,
+   "title": "教室严禁吃东西。",
+   "play": 13562,
+   "like": 94,
+   "danmaku": 1,
+   "favorites": 102,
+   "duration": "2:5",
+   "pubdate": 1796617530,
+   "pic": "//i2.hdslb.com/bfs/archive/12d2c97c740f8338350d688c39a6a4746c33d269.jpg",
+   "desc": "-",
+   "tag": "学习,校园,绘画,搞笑,音乐,2026英雄联盟年终盘点,学生,吃饭",
+   "typename": "日常",
+   "arcurl": "http://www.bilibili.com/video/av117743122645262",
+   "found_by": [
+    "我是不白吃"
+   ]
+  },
+  {
+   "bvid": "BV1GV411Y7G6",
+   "author": "山鬼徽羽堂工作室",
+   "mid": 8536240,
+   "title": "用各地方言打开《肥志百科-辣椒篇》，南北差异就是大！",
+   "play": 27284,
+   "like": 94,
+   "danmaku": 19,
+   "favorites": 71,
+   "duration": "5:40",
+   "pubdate": 1606416855,
+   "pic": "//i1.hdslb.com/bfs/archive/4b768519fd808080abd536b0124e07211600f00f.jpg",
+   "desc": "原创漫画：肥志\n二创出品：山鬼堂工作室\n策划：鸢朝以南、月亮狮子\n导演：雲默、猥琐萌\n音频：一蓑\n后期：月亮狮子\n审片：鸢朝以南\n\n【配音部】\n开场音：若冲；Robin\n念白：不忘初心；春香；沐鱼；冷白；李灏钦；沐颜；苏动动；PiPi；月亮狮子；Robin\n肥志：李灏钦\n部分辣椒仔：若冲\n马铃薯/枸杞：Robin\n茄子/哥伦布/群演：狼霸天\n普通角色：全村人的希望_赵富贵",
+   "tag": "BILIBILI好乡音,搞笑,科普,方言配音,2020秋季新番/国创创作挑战-全能赛道,配音,国漫,方言,方言版",
+   "typename": "国产原创相关",
+   "arcurl": "http://www.bilibili.com/video/av415466628",
+   "found_by": [
+    "我是不白吃"
+   ]
+  },
+  {
+   "bvid": "BV1fLU8zWEW4",
+   "author": "五行少女Studio",
+   "mid": 1125139622,
+   "title": "火妹被白羊涂上痒痒药，这下她可惨了！笑到睡着",
+   "play": 69557,
+   "like": 519,
+   "danmaku": 17,
+   "favorites": 970,
+   "duration": "1:32",
+   "pubdate": 1797566989,
+   "pic": "//i0.hdslb.com/bfs/archive/38ffd25727ab731e5e16140d6cb4d86144d19c39.jpg",
+   "desc": "BGM:鸣谢：音乐由[乌鸦Producer]提供\nSneaky Snitch - Kevin MacLeod",
+   "tag": "挠痒痒,五行少女,火妹,战败,女英雄",
+   "typename": "日常",
+   "arcurl": "http://www.bilibili.com/video/av117805332563303",
+   "found_by": [
+    "我是不白吃"
+   ]
+  },
+  {
+   "bvid": "BV1LEC7zKE8s",
+   "author": "小利和小漩",
+   "mid": 3632312428268344,
+   "title": "Spinosaurus VS Allosaurus（棘龙 VS 异特龙）",
+   "play": 4046,
+   "like": 23,
+   "danmaku": 0,
+   "favorites": 38,
+   "duration": "3:54",
+   "pubdate": 1796893266,
+   "pic": "//i0.hdslb.com/bfs/archive/cb1b1ac7076c4ffe20f4494899a60c36f16fa455.jpg",
+   "desc": "https://m.youtube.com/watch?v=cygjD3DwL8w&amp;t=1s",
+   "tag": "少儿英语,恐龙,儿童,儿歌,英语",
+   "typename": "日常",
+   "arcurl": "http://www.bilibili.com/video/av117761191708205",
+   "found_by": [
+    "我是不白吃"
+   ]
+  },
+  {
+   "bvid": "BV1fQWqzyENo",
+   "author": "GeorgePigChannel",
+   "mid": 482838691,
+   "title": "成语故事100集全集",
+   "play": 885634,
+   "like": 1227,
+   "danmaku": 1388,
+   "favorites": 3680,
+   "duration": "478:2",
+   "pubdate": 1760608895,
+   "pic": "//i0.hdslb.com/bfs/archive/b3f547ba6562a41b6b473534f1dc22cc4047bbf2.jpg",
+   "desc": "",
+   "tag": "成语故事,小学语文,成语",
+   "typename": "动画综合",
+   "arcurl": "http://www.bilibili.com/video/av115383239841710",
+   "found_by": [
+    "我是不白吃"
+   ]
+  },
+  {
+   "bvid": "BV1PkJd6DEXw",
+   "author": "学习动画课程",
+   "mid": 1444187146,
+   "title": "【1-4季 全108集】B站最全最搞笑的中国历史动画，初中历史动画，有趣的历史动画，看动画学初中历史",
+   "play": 3656,
+   "like": 18,
+   "danmaku": 0,
+   "favorites": 87,
+   "duration": "10097:50",
+   "pubdate": 1797638401,
+   "pic": "//i2.hdslb.com/bfs/archive/0af97cfefd2055d2463e2c9eda97a662c32374f8.jpg",
+   "desc": "",
+   "tag": "学习方法,英语学习,英语听力",
+   "typename": "日常",
+   "arcurl": "http://www.bilibili.com/video/av117469050111875",
+   "found_by": [
+    "我是不白吃"
+   ]
+  },
+  {
+   "bvid": "BV1pay6zUESu",
+   "author": "姑苏书院",
+   "mid": 180173726,
+   "title": "地理大百科启蒙动画《地理八分钟》【全200集】地理大百科动画✨ 6-15岁专属，3分钟解锁中外地理，视觉化呈现+趣味讲解，在家培养孩子探索力～",
+   "play": 17354,
+   "like": 243,
+   "danmaku": 78,
+   "favorites": 1157,
+   "duration": "2417:59",
+   "pubdate": 1795594523,
+   "pic": "//i2.hdslb.com/bfs/archive/afe16cb3f546ecbbd64ed76f2052b42cdc475103.jpg",
+   "desc": "最新完整课学习私信up，奔赴 B 站交流学习体会，结伴互相督促，保持稳定学习状态最新完整课学习私信up，奔赴 B 站交流学习体会，结伴互相督促，保持稳定学习状态",
+   "tag": "生活记录,地理,趣味,学习,知识,新人,教育,孩子,P1",
+   "typename": "校园学习",
+   "arcurl": "http://www.bilibili.com/video/av117676047338418",
+   "found_by": [
+    "我是不白吃"
+   ]
+  },
+  {
+   "bvid": "BV1LwYX6tEw6",
+   "author": "儿童教育视频",
+   "mid": 3493088355944724,
+   "title": "小鹿姐姐儿童益智早教儿歌动画片",
+   "play": 46021,
+   "like": 24,
+   "danmaku": 0,
+   "favorites": 54,
+   "duration": "181:8",
+   "pubdate": 1797237567,
+   "pic": "//i1.hdslb.com/bfs/archive/465b00f83f8715241719edc6d9ca5eb7a1e84f6f.png",
+   "desc": "-",
+   "tag": "英语听力,学习方法,英语学习",
+   "typename": "日常",
+   "arcurl": "http://www.bilibili.com/video/av117256080066740",
+   "found_by": [
+    "我是不白吃"
+   ]
+  },
+  {
+   "bvid": "BV1BFCuzjEGG",
+   "author": "乔治皮格_George_Pig",
+   "mid": 3546604464244865,
+   "title": "猪爸爸变成一个巨大的笼子？？ | 小猪佩奇搞笑视频……",
+   "play": 53966,
+   "like": 59,
+   "danmaku": 1,
+   "favorites": 42,
+   "duration": "45:3",
+   "pubdate": 1796550760,
+   "pic": "//i1.hdslb.com/bfs/archive/94dd03aad8891b3d3945784824288e6991d1b3b8.jpg",
+   "desc": "-",
+   "tag": "蓝色星原旅谣公测,搞笑视频,直播,剪辑,小猪佩奇,娱乐,搞笑,沙雕,笼子,爸爸",
+   "typename": "亲子",
+   "arcurl": "http://www.bilibili.com/video/av117738727086403",
+   "found_by": [
+    "我是不白吃"
+   ]
+  },
+  {
+   "bvid": "BV1EX1EzUEnp",
+   "author": "萌娃少儿百科",
+   "mid": 645150186,
+   "title": "100集少儿百科大全连续播放，趣味科普动画，满足孩子满满的好奇心",
+   "play": 11377,
+   "like": 34,
+   "danmaku": 1,
+   "favorites": 566,
+   "duration": "189:38",
+   "pubdate": 1795741226,
+   "pic": "//i1.hdslb.com/bfs/archive/b790fd21d5d6b7bb8b2066ea9ec0f43d72d7f058.jpg",
+   "desc": "这套100集少儿百科大全，涵盖宇宙星空、海洋生物、动植物、人体小知识、自然现象等丰富内容。用童趣动画把难懂的科学知识简单化，语言浅显易懂，贴合小朋友的认知。一集一个趣味问题，解答孩子心里无数个 “为什么”。合集支持连续播放，不用来回切换，适合日常早教、亲子陪伴观看。激发探索欲，培养科学思维，让孩子边看动画边收获知识，慢慢打开认知世界的大门。",
+   "tag": "百科,AI启蒙动画创作大赛,少儿,科学,少儿百科,少儿科普,亲子科普,百科大全,科普知识,亲子",
+   "typename": "同人·手书",
+   "arcurl": "http://www.bilibili.com/video/av117683748085045",
+   "found_by": [
+    "我是不白吃"
+   ]
+  },
+  {
+   "bvid": "BV1hPyFz1EeZ",
+   "author": "银琉___",
+   "mid": 1021064472,
+   "title": "儿童爱看动画",
+   "play": 13983,
+   "like": 83,
+   "danmaku": 1,
+   "favorites": 57,
+   "duration": "7:52",
+   "pubdate": 1797042289,
+   "pic": "//i2.hdslb.com/bfs/archive/b376f6fb468bec9bc156337e408c18f93f550d27.jpg",
+   "desc": "-",
+   "tag": "动画短片,儿童,动画",
+   "typename": "日常",
+   "arcurl": "http://www.bilibili.com/video/av117770939276817",
+   "found_by": [
+    "我是不白吃"
+   ]
+  },
+  {
+   "bvid": "BV1t4TrzhEL5",
+   "author": "逍哥儿遥弟儿",
+   "mid": 472723678,
+   "title": "四大名著-乐乐课堂-西游记-动画版，全100集，小朋友超爱看，完整放送",
+   "play": 419681,
+   "like": 1458,
+   "danmaku": 4678,
+   "favorites": 3956,
+   "duration": "373:50",
+   "pubdate": 1749533086,
+   "pic": "//i2.hdslb.com/bfs/archive/a86a7d5f285999075254aea8e3fc904552e2a011.jpg",
+   "desc": "直接全集放送，就冲这么方便，不给个一键三连吗？",
+   "tag": "西游记",
+   "typename": "校园学习",
+   "arcurl": "http://www.bilibili.com/video/av114656735663243",
+   "found_by": [
+    "我是不白吃"
+   ]
+  },
+  {
+   "bvid": "BV11vsD6mEa4",
+   "author": "诸葛学堂加油站",
+   "mid": 3546619729414650,
+   "title": "全135集《十万个为什么儿童版》：孩子脑袋里这 20 个奇思妙想，爸妈招架得住吗？亲子 “问答大挑战” 来啦！",
+   "play": 74423,
+   "like": 150,
+   "danmaku": 8,
+   "favorites": 1242,
+   "duration": "2797:32",
+   "pubdate": 1796176140,
+   "pic": "//i1.hdslb.com/bfs/archive/bd50dd261d3b5fb1d716c6ee88c4b142f447905d.jpg",
+   "desc": "",
+   "tag": "儿童,爸妈,育儿,脑袋,奇思妙想,亲子,家庭教育,孩子",
+   "typename": "校园学习",
+   "arcurl": "http://www.bilibili.com/video/av117638818697499",
+   "found_by": [
+    "我是不白吃"
+   ]
+  },
+  {
+   "bvid": "BV1QU4y1h74T",
+   "author": "鳮湯來咯",
+   "mid": 141276992,
+   "title": "【合集/720P】西游记动画版 52集全",
+   "play": 9484899,
+   "like": 48746,
+   "danmaku": 70891,
+   "favorites": 105715,
+   "duration": "1284:1",
+   "pubdate": 1619300551,
+   "pic": "//i2.hdslb.com/bfs/archive/c8a36619586e50acbcc32bf057eb886642fd38f8.jpg",
+   "desc": "网络 \n大型国产动画片《西游记》描述了孙悟空和他的两个师弟猪八戒和沙僧共同保护师傅唐僧，由东土大唐去西天取经的过程。师徒四人沿途历尽千辛万苦、斗妖降魔、劈荆斩棘，经历九九八十一难取回真经，终于修成正果。",
+   "tag": "唐僧,科幻,孙悟空,经典,战斗,西游记,怀旧,猴哥,冒险,动作",
+   "typename": "国产动画",
+   "arcurl": "http://www.bilibili.com/video/av672652328",
+   "found_by": [
+    "我是不白吃"
+   ]
+  },
+  {
+   "bvid": "BV1SZUMzLEjp",
+   "author": "v社摸鱼-CleverMonk",
+   "mid": 3546738906368860,
+   "title": "52集全 《西游记的故事》超高清1080P-经典名著启蒙动画片-专为儿童打造！",
+   "play": 2491,
+   "like": 9,
+   "danmaku": 0,
+   "favorites": 25,
+   "duration": "1234:19",
+   "pubdate": 1797349759,
+   "pic": "//i2.hdslb.com/bfs/archive/9437f0f1acf809e5701f4a966b1560044798cec5.jpg",
+   "desc": "",
+   "tag": "vibe知识上新啦,四大名著,生活记录,启蒙动画片,经典名著,记录,儿童,西游记,原创,动画",
+   "typename": "动画综合",
+   "arcurl": "http://www.bilibili.com/video/av117791071936213",
+   "found_by": [
+    "我是不白吃"
+   ]
+  },
+  {
+   "bvid": "BV1dGH86wEgD",
+   "author": "B站动画学院",
+   "mid": 697292963,
+   "title": "央视力荐-专为儿童拍的100部高分纪录片",
+   "play": 6393,
+   "like": 43,
+   "danmaku": 7,
+   "favorites": 267,
+   "duration": "1202:56",
+   "pubdate": 1797296108,
+   "pic": "//i0.hdslb.com/bfs/archive/252bd309a3bf61a73e4b741c63eec26a7439ec19.jpg",
+   "desc": "-",
+   "tag": "学习方法,英语学习,英语听力",
+   "typename": "电子竞技",
+   "arcurl": "http://www.bilibili.com/video/av117373151483430",
+   "found_by": [
+    "我是不白吃"
+   ]
+  },
+  {
+   "bvid": "BV1KwyAzyEKP",
+   "author": "cql8540",
+   "mid": 300467154,
+   "title": "【《呱球闯祸日记》爆笑时刻",
+   "play": 11458,
+   "like": 98,
+   "danmaku": 0,
+   "favorites": 99,
+   "duration": "142:44",
+   "pubdate": 1797077934,
+   "pic": "//i0.hdslb.com/bfs/archive/4902af5826438b68fbaba266b86e40aaadb8ed52.jpg",
+   "desc": "-",
+   "tag": "有趣,娱乐,搞笑",
+   "typename": "野生动物",
+   "arcurl": "http://www.bilibili.com/video/av117773288083819",
+   "found_by": [
+    "我是不白吃"
+   ]
+  },
+  {
+   "bvid": "BV1Pc1EzsExH",
+   "author": "走失城北1031",
+   "mid": 259899751,
+   "title": "作者是知道我们想看什么，张继修仙传36-40 #这也能开播 #AI原创剧情 #AI漫剧 #AI真人剧 #修仙",
+   "play": 323703,
+   "like": 2025,
+   "danmaku": 566,
+   "favorites": 3668,
+   "duration": "10:38",
+   "pubdate": 1795687035,
+   "pic": "//i2.hdslb.com/bfs/archive/2e15178f5762ccb18b986cd41775a6de156b40ef.jpg",
+   "desc": "因为有人非法搬运本剧谋取私利，后续剧情均为粉丝专属，敬请谅解。\n版权声明：本账号所有《张继修仙传》AI 漫剧为本人独立原创，剧本、角色设定、分镜、生成画面均为原创，受著作权法保护。未经本人书面授权，禁止搬运、剪辑、镜像裁切、跨平台转发商用。一经发现盗用，我将固定全套证据提交平台投诉维权，保留追责权利。",
+   "tag": "影视叨叨talking大会,AI原创,修仙,凡人修仙传,剧情向,美女,性感身材,大长腿,仙侠,原创剧情",
+   "typename": "影视剪辑",
+   "arcurl": "http://www.bilibili.com/video/av117682103982212",
+   "found_by": [
+    "我是不白吃"
+   ]
+  },
+  {
+   "bvid": "BV1wo1VzrEzp",
+   "author": "Sprunki次元",
+   "mid": 3546853624777299,
+   "title": "试看186次不笑挑战，Spruki名场面合集",
+   "play": 6779,
+   "like": 30,
+   "danmaku": 2,
+   "favorites": 26,
+   "duration": "11:25",
+   "pubdate": 1795924770,
+   "pic": "//i1.hdslb.com/bfs/archive/9f724aa9c28df70b9763afc72cdc08a1179f3311.jpg",
+   "desc": "精彩视频，感谢观看和三连！",
+   "tag": "Spruki,动画meme,动画师日常,医疗题材,不笑挑战,经典回顾,搞笑动画,鬼畜素材",
+   "typename": "同人·手书",
+   "arcurl": "http://www.bilibili.com/video/av117697723570193",
+   "found_by": [
+    "我是不白吃"
+   ]
+  },
+  {
+   "bvid": "BV1vRCsz9Eve",
+   "author": "陈小桃动漫",
+   "mid": 3747565742853154,
+   "title": "咕嘎乐魂小剧场合集一口气看到爽！",
+   "play": 31708,
+   "like": 31,
+   "danmaku": 0,
+   "favorites": 20,
+   "duration": "6:57",
+   "pubdate": 1796980667,
+   "pic": "//i0.hdslb.com/bfs/archive/c00edc3e7223434c33edca7d20002956a58faa3c.jpg",
+   "desc": "-",
+   "tag": "搞笑,UP动画剧场,乐魂,一口气看到爽,咕咕嘎嘎,合集",
+   "typename": "日常",
+   "arcurl": "http://www.bilibili.com/video/av117766862411094",
+   "found_by": [
+    "我是不白吃"
+   ]
+  },
+  {
+   "bvid": "BV1BXHw6cERy",
+   "author": "喵喵王小橘",
+   "mid": 1271516343,
+   "title": "喵喵师傅第一季（上）精修合集",
+   "play": 610673,
+   "like": 14733,
+   "danmaku": 751,
+   "favorites": 7484,
+   "duration": "18:33",
+   "pubdate": 1792813963,
+   "pic": "//i0.hdslb.com/bfs/archive/3642de140c3a844c4d7a48a6a628041cf098bab1.jpg",
+   "desc": "喵喵师傅营业中第一季上部，1-9集精修版合集。感谢各位观众老爷哥哥姐姐叔叔阿姨的喜爱，猫已经在拍第一季中部了，敬请期待。",
+   "tag": "喵喵师傅营业中,妙脆角猫,AI萌宠,萌宠,猫咪,猫,萌宠UP主加更计划,可爱到爆炸,喵喵,治愈",
+   "typename": "小剧场",
+   "arcurl": "http://www.bilibili.com/video/av117493846772834",
+   "found_by": [
+    "我是不白吃"
+   ]
+  },
+  {
+   "bvid": "BV1EXkazLEY2",
+   "author": "DONA多纳中文",
+   "mid": 435057298,
+   "title": "黑面搭配辣炒年糕，浓郁酱汁裹满每一根，香辣软糯，一口就被惊艳到！",
+   "play": 29627,
+   "like": 239,
+   "danmaku": 16,
+   "favorites": 271,
+   "duration": "6:16",
+   "pubdate": 1796442582,
+   "pic": "//i0.hdslb.com/bfs/archive/3a4a2d8be0626d596feab800ac2b2c78f4f6abf3.jpg",
+   "desc": "",
+   "tag": "记录我的美食日常,韩国吃播,生活记录,美食制作,美食教程,学习,多纳美食,美食挑战,记录",
+   "typename": "美食记录",
+   "arcurl": "http://www.bilibili.com/video/av117731647036102",
+   "found_by": [
+    "我是不白吃"
+   ]
+  },
+  {
+   "bvid": "BV1vRmQzVEyt",
+   "author": "爱学习学院",
+   "mid": 3493082412616443,
+   "title": "【1-4季 全108集】B站最全最搞笑的中国历史动画，初中历史动画，有趣的历史动画，看动画学初中历史 附送配套资料！！！",
+   "play": 7902,
+   "like": 51,
+   "danmaku": 2,
+   "favorites": 240,
+   "duration": "10709:37",
+   "pubdate": 1797460800,
+   "pic": "//i1.hdslb.com/bfs/archive/a49adbfc5c5b037612559449f4e0f14ebaceb51b.jpg",
+   "desc": "",
+   "tag": "学习方法,英语学习,英语听力",
+   "typename": "日常",
+   "arcurl": "http://www.bilibili.com/video/av117797044618850",
+   "found_by": [
+    "我是不白吃"
+   ]
+  },
+  {
+   "bvid": "BV1i8k6zAEWM",
+   "author": "清北学长李狗蛋",
+   "mid": 513996110,
+   "title": "全308集【最新高清版清华附小小学英语】1-6年级 英语启蒙动画片 看动画学英语磨耳朵零基础",
+   "play": 11206,
+   "like": 69,
+   "danmaku": 3,
+   "favorites": 515,
+   "duration": "2742:41",
+   "pubdate": 1797472800,
+   "pic": "//i0.hdslb.com/bfs/archive/8632bdf89f6c5de7e8a711c5474e4c6ae9a74840.jpg",
+   "desc": "",
+   "tag": "自然拼读,小学英语,新概念英语,英语学习,字母,基础,小学,零基础,英语,动画",
+   "typename": "校园学习",
+   "arcurl": "http://www.bilibili.com/video/av117720003644361",
+   "found_by": [
+    "我是不白吃"
+   ]
+  },
+  {
+   "bvid": "BV1tr4y1W71y",
+   "author": "DONA多纳中文",
+   "mid": 435057298,
+   "title": "一桌香辣海鲜煮烹饪，多纳和妹妹开始品尝美食啦！",
+   "play": 13079360,
+   "like": 11271,
+   "danmaku": 4961,
+   "favorites": 8293,
+   "duration": "4:16",
+   "pubdate": 1648090930,
+   "pic": "//i2.hdslb.com/bfs/archive/f69a4c7436977277c18b20f43c3bb40d21bad559.jpg",
+   "desc": "一桌香辣海鲜煮烹饪，多纳和妹妹开始品尝美食啦！一桌香辣海鲜煮烹饪，多纳和妹妹开始品尝美食啦！一桌香辣海鲜煮烹饪，多纳和妹妹开始品尝美食啦！一桌香辣海鲜煮烹饪，多纳和妹妹开始品尝美食啦！一桌香辣海鲜煮烹饪，多纳和妹妹开始品尝美食啦！一桌香辣海鲜煮烹饪，多纳和妹妹开始品尝美食啦！一桌香辣海鲜煮烹饪，多纳和妹妹开始品尝美食啦！一桌香辣海鲜煮烹饪，多纳和妹妹开始品尝美食啦！一桌香辣海鲜煮烹饪，多纳和妹妹开始品尝美食啦！",
+   "tag": "搞笑,搞笑视频,日常,打卡挑战,生活,VLOG,记录,美食品尝,美食",
+   "typename": "美食测评",
+   "arcurl": "http://www.bilibili.com/video/av767596732",
+   "found_by": [
+    "我是不白吃"
+   ]
+  },
+  {
+   "bvid": "BV1sFSwzREod",
+   "author": "TyxhxXXX",
+   "mid": 384556243,
+   "title": "不白吃未来实验室",
+   "play": 13,
+   "like": 0,
+   "danmaku": 0,
+   "favorites": 0,
+   "duration": "57:47",
+   "pubdate": 1797849751,
+   "pic": "//i2.hdslb.com/bfs/archive/d135b2e9734e21eddccf6a74868c57417cbc3702.jpg",
+   "desc": "",
+   "tag": "现场",
+   "typename": "音乐现场",
+   "arcurl": "http://www.bilibili.com/video/av117823871452751",
+   "found_by": [
+    "不白吃 山海经"
+   ]
+  },
+  {
+   "bvid": "BV1kt411u7A1",
+   "author": "重力聿画",
+   "mid": 109628076,
+   "title": "【吃了不白吃】炼了一辈子的丹，竟然炼出了...它？！",
+   "play": 128058,
+   "like": 1352,
+   "danmaku": 17,
+   "favorites": 253,
+   "duration": "0:41",
+   "pubdate": 1564807867,
+   "pic": "//i1.hdslb.com/bfs/archive/e59bbc27595b77cc894c338a04d6b56dd5a4e40e.jpg",
+   "desc": "史上最畅销的“长生不老药”",
+   "tag": "有声漫画,豆腐,搞笑,美食,不白吃的美食冷姿势,冷知识",
+   "typename": "动态漫.广播剧",
+   "arcurl": "http://www.bilibili.com/video/av62000237",
+   "found_by": [
+    "不白吃 山海经"
+   ]
+  },
+  {
+   "bvid": "BV1fuyczcEfk",
+   "author": "不白吃是我-",
+   "mid": 3546947304556839,
+   "title": "娃爱读的不白吃漫话山海经,终于更新啦!",
+   "play": 2708,
+   "like": 62,
+   "danmaku": 6,
+   "favorites": 20,
+   "duration": "1:9",
+   "pubdate": 1797059078,
+   "pic": "//i2.hdslb.com/bfs/archive/16b353696a8f833eae6899eb32245ac761c14869.jpg",
+   "desc": "",
+   "tag": "国漫,原创动画,国产动画,故事,原创",
+   "typename": "同人·手书",
+   "arcurl": "http://www.bilibili.com/video/av117772046565876",
+   "found_by": [
+    "不白吃 山海经"
+   ]
+  },
+  {
+   "bvid": "BV1jwY1zsEPh",
+   "author": "bili_78956095491",
+   "mid": 3546960822798806,
+   "title": "【山海经】全50集 给孩子看的山海经 神兽合集 历史启蒙",
+   "play": 5654,
+   "like": 9,
+   "danmaku": 0,
+   "favorites": 76,
+   "duration": "610:23",
+   "pubdate": 1755442268,
+   "pic": "//i0.hdslb.com/bfs/archive/e77100a73a5c1407bfab1b95391b2e94a8ea6e22.jpg",
+   "desc": "【山海经】全50集 给孩子看的山海经 神兽合集 历史启蒙",
+   "tag": "科普,动画,神兽,历史,山海经,故事",
+   "typename": "国产原创相关",
+   "arcurl": "http://www.bilibili.com/video/av115044574563709",
+   "found_by": [
+    "不白吃 山海经"
+   ]
+  },
+  {
+   "bvid": "BV15B4y1U7eq",
+   "author": "无时50",
+   "mid": 693504245,
+   "title": "一看见红毛太激动了，没忍住就剪了一下，太爱了！",
+   "play": 199472,
+   "like": 1769,
+   "danmaku": 60,
+   "favorites": 1923,
+   "duration": "0:16",
+   "pubdate": 1650093372,
+   "pic": "//i0.hdslb.com/bfs/archive/71074d69b04f4b99df850d9ca4c49d271b1ee986.jpg",
+   "desc": "-",
+   "tag": "不白吃话山海经,不白吃",
+   "typename": "动画综合",
+   "arcurl": "http://www.bilibili.com/video/av595713861",
+   "found_by": [
+    "不白吃 山海经"
+   ]
+  },
+  {
+   "bvid": "BV1y213zzENR",
+   "author": "H-マサユキ",
+   "mid": 23599625,
+   "title": "不白吃猎奇恐怖AI视频（库存）",
+   "play": 8296,
+   "like": 185,
+   "danmaku": 1,
+   "favorites": 122,
+   "duration": "1:11",
+   "pubdate": 1795912931,
+   "pic": "//i2.hdslb.com/bfs/archive/acca017be3a8b9b9919393fc39abd99b2fde4496.jpg",
+   "desc": "-",
+   "tag": "sora",
+   "typename": "日常",
+   "arcurl": "http://www.bilibili.com/video/av117696934972120",
+   "found_by": [
+    "不白吃 山海经"
+   ]
+  },
+  {
+   "bvid": "BV19bMJ6YEeL",
+   "author": "账号已注销",
+   "mid": 3706977314146885,
+   "title": "红的不吃、白的吃不吃？",
+   "play": 18423,
+   "like": 854,
+   "danmaku": 2,
+   "favorites": 1389,
+   "duration": "0:27",
+   "pubdate": 1783585587,
+   "pic": "//i2.hdslb.com/bfs/archive/805525ff2ba18c0450cc99e7dbced2aa5552a7e7.jpg",
+   "desc": "-",
+   "tag": "生活记录,放松,诱惑,运动",
+   "typename": "日常",
+   "arcurl": "http://www.bilibili.com/video/av116889061691682",
+   "found_by": [
+    "不白吃 山海经"
+   ]
+  },
+  {
+   "bvid": "BV17pmUzBExX",
+   "author": "我是周航宇",
+   "mid": 3461566429137207,
+   "title": "我是不白吃 娃爱读的不白吃漫话山海经，终于更新啦！",
+   "play": 107,
+   "like": 1,
+   "danmaku": 0,
+   "favorites": 0,
+   "duration": "1:12",
+   "pubdate": 1797413282,
+   "pic": "//i2.hdslb.com/bfs/archive/3e2bd94fc431fae90ee3b7343a1ff748cd89c6ff.jpg",
+   "desc": "-",
+   "tag": "非人哉,山海经,动画短片,原创动画,国产动画,我是不白吃,故事",
+   "typename": "日常",
+   "arcurl": "http://www.bilibili.com/video/av117795266234770",
+   "found_by": [
+    "不白吃 山海经"
+   ]
+  },
+  {
+   "bvid": "BV1FtXeYMEYY",
+   "author": "一朵叔叔",
+   "mid": 1330927429,
+   "title": "农村美食，吃不懂的会觉得sao",
+   "play": 2016769,
+   "like": 177669,
+   "danmaku": 1906,
+   "favorites": 23354,
+   "duration": "4:47",
+   "pubdate": 1742482985,
+   "pic": "//i0.hdslb.com/bfs/archive/7640ec6d5df1127a8802280673e7963d78e400b5.jpg",
+   "desc": "-",
+   "tag": "萌宠,环形赤脚肌,伪科普,这不是山海经,原创动画,荒野求生",
+   "typename": "动画综合",
+   "arcurl": "http://www.bilibili.com/video/av114195345575787",
+   "found_by": [
+    "不白吃 山海经"
+   ]
+  },
+  {
+   "bvid": "BV11KCvB7EqY",
+   "author": "VitoHahaha",
+   "mid": 385026296,
+   "title": "讲给孩子的山海经动画 20集全",
+   "play": 31519,
+   "like": 118,
+   "danmaku": 11,
+   "favorites": 168,
+   "duration": "24:26",
+   "pubdate": 1763389632,
+   "pic": "//i0.hdslb.com/bfs/archive/4110b6250aeefc2b269f217ff5baf020adcb4876.jpg",
+   "desc": "-",
+   "tag": "影视剪辑,经典电影,电视剧,宝藏知识UP跃迁计划",
+   "typename": "国产动画",
+   "arcurl": "http://www.bilibili.com/video/av115564399828251",
+   "found_by": [
+    "不白吃 山海经"
+   ]
+  },
+  {
+   "bvid": "BV1ZwhGztEQK",
+   "author": "蜂舞漫游记",
+   "mid": 1480003644,
+   "title": "卡布奇诺换了一个新脑袋",
+   "play": 185508,
+   "like": 575,
+   "danmaku": 16,
+   "favorites": 413,
+   "duration": "0:58",
+   "pubdate": 1754202473,
+   "pic": "//i2.hdslb.com/bfs/archive/b826ed5879289542137e3ddb6e64dcf9c65bdf2a.jpg",
+   "desc": "",
+   "tag": "原创动画,动漫,动画短片群星计划,二次元,国外山海经",
+   "typename": "同人·手书",
+   "arcurl": "http://www.bilibili.com/video/av114963406392137",
+   "found_by": [
+    "不白吃 山海经"
+   ]
+  },
+  {
+   "bvid": "BV1Ei4y1u7an",
+   "author": "游聘怀",
+   "mid": 96933928,
+   "title": "【恩白】温馨叙事  ｜个人萌点合集",
+   "play": 8666,
+   "like": 171,
+   "danmaku": 11,
+   "favorites": 224,
+   "duration": "17:49",
+   "pubdate": 1599500106,
+   "pic": "//i1.hdslb.com/bfs/archive/27d0bfe63c473c7b1b055936500f04621fe3ba0e.jpg",
+   "desc": "粗略剪了几个近两期恩白直播，个人比较喜欢の片段，当然如果想听更具体的内容还是得听完整版直播の。\n回想听白姥爷说《山海经》の这几期下来，倒是生出了对实体书的兴趣。hhhh~又是被白姥爷人格魅力折服の一天❤️",
+   "tag": "学习,九月打卡挑战,记录,山海经,吾恩,苍白",
+   "typename": "日常",
+   "arcurl": "http://www.bilibili.com/video/av542050113",
+   "found_by": [
+    "不白吃 山海经"
+   ]
+  },
+  {
+   "bvid": "BV1i34y1H7vf",
+   "author": "Tati罗老师桌游",
+   "mid": 296629191,
+   "title": "神话故事也能玩尬的？互坑就完事儿了~280期~不白吃话山海经",
+   "play": 33028,
+   "like": 100,
+   "danmaku": 1,
+   "favorites": 61,
+   "duration": "9:51",
+   "pubdate": 1657837051,
+   "pic": "//i1.hdslb.com/bfs/archive/e38a375ec78d221303fd956093285b22728cd200.jpg",
+   "desc": "无厘头小游戏\n非常适合聚会尬嗨！",
+   "tag": "桌游棋牌暑期创作,聚会,桌游棋牌,桌游棋牌暑期创作营,游戏",
+   "typename": "桌游棋牌",
+   "arcurl": "http://www.bilibili.com/video/av813424874",
+   "found_by": [
+    "不白吃 山海经"
+   ]
+  },
+  {
+   "bvid": "BV1sU411o7bX",
+   "author": "学习动画课程",
+   "mid": 1444187146,
+   "title": "全20集【山海经】给孩子的神话故事 让想象力突破天际",
+   "play": 64008,
+   "like": 506,
+   "danmaku": 55,
+   "favorites": 2282,
+   "duration": "85:7",
+   "pubdate": 1765631087,
+   "pic": "//i0.hdslb.com/bfs/archive/2a8aff0d9701b8f74edfee630d0db93e44035f58.png",
+   "desc": "网络",
+   "tag": "启蒙动画,日常英语,育儿,校园学习,英语听力,英语学习,英语启蒙,少儿英语,儿童英语",
+   "typename": "亲子",
+   "arcurl": "http://www.bilibili.com/video/av1905234856",
+   "found_by": [
+    "不白吃 山海经"
+   ]
+  },
+  {
+   "bvid": "BV1xpCuzhEmJ",
+   "author": "萤色剪辑馆",
+   "mid": 3747589507779330,
+   "title": "《山海》超长合集一口气看完",
+   "play": 3375,
+   "like": 28,
+   "danmaku": 0,
+   "favorites": 60,
+   "duration": "97:52",
+   "pubdate": 1796545990,
+   "pic": "//i2.hdslb.com/bfs/archive/95e3d3739f6f87aadc7bec513b875c1311ac9a7a.jpg",
+   "desc": "一条还没化龙的泥鳅被卡在“门缝”里， 猎妖司的司灯大人用追龙灯一路追杀。它靠藏起龙鳞、装成泥鳅、 借水脉和南山黎青等人接应，才勉强脱身， 但“门债”已经入骨，后面还得还。",
+   "tag": "玄幻,山海经,ai动画,山海,一口气,原创动漫",
+   "typename": "影视剪辑",
+   "arcurl": "http://www.bilibili.com/video/av117738408313320",
+   "found_by": [
+    "不白吃 山海经"
+   ]
+  },
+  {
+   "bvid": "BV1sR1bBMErW",
+   "author": "桃花泡泡水",
+   "mid": 2043366665,
+   "title": "不一样的西游",
+   "play": 51681,
+   "like": 951,
+   "danmaku": 6,
+   "favorites": 996,
+   "duration": "3:35",
+   "pubdate": 1762393322,
+   "pic": "//i2.hdslb.com/bfs/archive/0444118cc9fa204586b7ddcb5d0331678a385dbe.jpg",
+   "desc": "-",
+   "tag": "短剧种草计划,孙悟空,国产动画,西游记",
+   "typename": "动画综合",
+   "arcurl": "http://www.bilibili.com/video/av115500193488332",
+   "found_by": [
+    "不白吃 山海经"
+   ]
+  },
+  {
+   "bvid": "BV1kTtceNEHS",
+   "author": "爱学习学院",
+   "mid": 3493082412616443,
+   "title": "【20集全】山海经给孩子的神话故事，让想象力突破天际-儿童故事 少儿故事 幼儿故事 成长故事 语文学习 课程 教程 线上学习 在线课程",
+   "play": 297394,
+   "like": 1178,
+   "danmaku": 386,
+   "favorites": 5036,
+   "duration": "101:58",
+   "pubdate": 1726741354,
+   "pic": "//i1.hdslb.com/bfs/archive/7ca14fa9afd9f8f715fdaea1eafea7d9a1eb7311.png",
+   "desc": "网络",
+   "tag": "理化生政史地,小初高,校园学习,育儿,动画路线规划,亲子,知识",
+   "typename": "亲子",
+   "arcurl": "http://www.bilibili.com/video/av113132492030997",
+   "found_by": [
+    "不白吃 山海经"
+   ]
+  }
+ ]
+}

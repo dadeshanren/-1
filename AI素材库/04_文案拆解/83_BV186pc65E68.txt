@@ -1,0 +1,50 @@
+序号：83｜BVID：BV186pc65E68｜分区：06_Claude_3D可爱动画
+标题：【4K60】用10亿token 13017帧 画出Claude眼中的世界 | world.execute(me);
+UP主：真寻Mahiro（mid 56474986）
+链接：https://www.bilibili.com/video/BV186pc65E68
+数据：播放 1,273,423｜点赞 71,904｜投币 36,774｜收藏 60,681｜分享 13,678｜弹幕 878｜评论 3,337
+点赞率：5.65%｜时长：217秒｜发布时间：2026-10-06
+标签：发现《world.execute(me);》 / B站AI无限竞技场 / 原创动画 / AI / MV / 编程 / claude / Opus5.5 / 克劳德小姐 / Mili / world.execute(me)
+
+【简介/文案原文】
+Mili - world.execute(me); 非官方同人MV
+
+一个聊天窗口就是她的全部世界
+
+项目已开源，仓库链接见评论区up笔记或动态
+～(∠・ω< )⌒★
+
+· 全片 13,017 帧（4K 3840×2160 / 60 帧 / 3 分 37 秒）无剪辑、合成软件和视频素材：每一帧都是代码画出来的（Canvas 2D + WebGL 后期），由无头浏览器逐帧渲染，再用 ffmpeg 封装。
+· 动画、分镜、踩点和封面：全部由 Claude（Claude Code 模型Opus 5.5）写代码生成绘制，共 87 个镜头、约 1.26 万行代码。
+· 人物插图（剪影）：ChatGPT (image_gen)
+· 音乐：原曲音频，没有用 AI 做任何调整。
+
+· 共处理约 10.1 亿 token：缓存读取 9.75 亿、缓存写入 3,161 万、输出 663 万、未缓存输入不到 1 万。
+· 按 API 标价折算约 508 美元，约合每帧 4 美分。
+· 为了检查，开发过程中前后渲染了 16 万帧以上的视频和约 8,900 张静帧。
+
+【注意】
+本片含闪烁画面与强光（2:33–3:17 最集中），光敏感者请留意。
+
+原曲：Mili — world.execute(me);（作曲 Mili / Cassie Wei，作词 Mili）。音乐、歌词与录音的版权归@ProjectMili  及相关权利人所有。
+本片是非盈利的个人同人创作，与 Mili、Anthropic、OpenAI 均无关联，未获官方授权或背书。
+
+灵感：野生大K《GPT6-Astra眼中的world.execute(me)》
+BV1Jwhy6BEMJ
+
+西西弗斯的风车 《【4K】如果聊天窗口就是她的整个世界 —— world.execute(me)》 
+BV1xCai6aE9g
+
+*第二段副歌溜冰，我做完自己听了好久才发出来 ～(∠・ω< )⌒★
+
+特别鸣谢@我不是向量  @MEdicine_84  提供的建议
+
+【评论区高赞反馈（前15条）】
+- [4518赞] This is my favorite claude video! I have watched 1000 times [星星眼]
+
+Please make more!
+- [4207赞] 我们已终止你对Claude的访问权限
+- [2292赞] 可惜A÷不当人，不然对不少国内用户使用克劳德就等于“找到属于我的蒙娜丽莎”了吧[热]
+
+【入选说明】
+真寻Mahiro《Claude眼中的世界》world.execute(me)：10亿token/13017帧，每帧代码渲染，Opus5.5编程动画天花板

@@ -1,0 +1,23 @@
+序号：58｜BVID：BV1E7wtzaEdq｜分区：03_AI博主_教程_Agent工具
+标题：从 LLM 到 Agent Skill，一期视频带你打通底层逻辑！
+UP主：马克的技术工作坊（mid 1815948385）
+链接：https://www.bilibili.com/video/BV1E7wtzaEdq
+数据：播放 2,381,390｜点赞 116,200｜投币 79,215｜收藏 201,116｜分享 39,718｜弹幕 3,464｜评论 4,382
+点赞率：4.88%｜时长：1951秒｜发布时间：2026-03-14
+标签：知识小店AI技能进阶季 / AI / 教程 / Context / Agent Skills / MCP / 大模型 / Agent / Token / Prompt / LLM
+
+【简介/文案原文】
+AI 核心概念大串联：LLM, Token, Context, Context Window, Prompt, User Prompt, System Prompt, Tool, MCP, Agent, Agent Skill，一期视频带你打通 AI 底层逻辑！
+
+【评论区高赞反馈（前15条）】
+- [1913赞] 谢谢up主，已经分享给小伙伴一起学习哈哈，分享下我的笔记[doge_金箍]
+- [1476赞] &#34;LLM&#34;     语言文本模型
+&#34;Token&#34;    LLM的输出输出，输入的Token通常比输出Token要贵好几倍，看不同厂商。
+&#34;Context&#34;  上下文
+&#34;Prompt&#34;   提示词，现在的大部分的产品，不仅仅是个LLM了，基本都进化成Agent了。进化的核心就是因为prompt，在Agent上prompt其实更多是定义Agent本身的能力以及约束，这部分就是system prompt，用户输入你好，背后Agent会携带很多东西给LLM，所有这些Agent提交给LLM的内容组合起来就是输入的Token了。
+&#34;loop&#34;    Agent的另一个核心，Agent本身如何与接入的LLM循环调用，达到目的。
+&#34;Tool&#34;    工具，有内置工具，像openclaw就只有4个内置工具，但是可
+- [522赞] 一图解释
+
+【入选说明】
+马克的技术工作坊：从LLM到Agent Skill，116k赞/238万播放；Agent底层逻辑
